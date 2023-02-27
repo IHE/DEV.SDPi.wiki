@@ -1,0 +1,13 @@
+*Gemini SES+MDI Program articles ...*
+
+* https://github.com/IHE/sdpi-fhir/wiki[Home]
+* link:Program-Coordination-Co-Working-Spaces[Gemini Program Coordination & Co-Working Spaces] +
+* link:IHE-SDPi-Supplement[IHE SDPi Supplement] +
+** link:SDPi-Editorial-Planning-and-Versions[SDPi Editorial Plan & Versions] +
+** link:Crafting-AsciiDoc-based-SDPi-Supplement-Content[Crafting AsciiDoc-based SDPi Supplement Content] +
+** link:SDPi-File-Organization-Scheme[SDPi File Organization Scheme] +
+** link:IHE-TF-SDPi-Content-in-AsciiDoc[IHE Technical Framework / SDPi Content in AsciiDoc] +
+** link:Managing-SDPi-Development-Using-GitHub-Projects[Managing SDPi Development Using GitHub Projects] +
+* link:Conformity-Assessment-and-Tooling[Conformity Assessment (CA) & Tooling Collection]
+
+

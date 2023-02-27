@@ -1,0 +1,22 @@
+*Gemini SES+MDI Project / SDC/SDPi+FHIR Repository* (sdpi-fhir) 
+
+This sdpi-fhir repository contains artifacts developed as part of the joint HL7-IHE Gemini SES+MDI Project - *Safe, Effective & Secure Medical Device Interoperability!*
+
+The core standards being leveraged include ISO/IEEE 11073 Service-oriented Device Connectivity (*SDC*) family + HL7 V2 and *FHIR* implementation guides and profiles.   The IHE Service-oriented Device Point-of-care Interoperability (*SDPi*) profile integrates and "profiles" these standards to achieve the goal of SES+MDI:
+
+[,,indent=5]
+____
+*_A robust international ecosystem of open standards-based interoperable plug-and-trust medical device and health software products_*  
+____
+
+The articles below help navigate the repository sections, their purpose, content and development guidance.
+
+For general and extensive program information (including presentations, meeting notes, "Topics of Interest"), see the https://confluence.hl7.org/x/aojGBg[Gemini SES+MDI Library] and other pages listed on the navigation pane on the left side of the screen.
+
+*Articles & Collections*
+
+* link:Program-Coordination-Co-Working-Spaces[Gemini SES+MDI Program Coordination & Co-Working Spaces]
+* Organization of the sdpi-fhir repository
+* link:IHE-SDPi-Supplement[IHE SDPi Supplement Collection]
+* link:Conformity-Assessment-and-Tooling[Conformity Assessment (CA) & Tooling Collection]
+* ...

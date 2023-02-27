@@ -1,0 +1,11 @@
+= IHE Technical Framework / SDPi Content in AsciiDoc
+0.1, 2022.09.09: AsciiDoc article / repo wiki
+:toc: right
+:icons: font
+
+
+NOTE: The content for this article is first being developed within the sdpi-fhir repository to facilitate handy access and updates by SDPi content editors.  Once SDPi 1.0 is published, then that article content will be refactored and included here.  +
+{EMPTY} +
+For the article under development, see https://github.com/IHE/sdpi-fhir/tree/master/SDPi_Supplement/sdpi-article-ihe-tf-asciidoc-cookbook.adoc[SDPi Article:  IHE TF AsciiDoc Cookbook].
+
+{empty} +

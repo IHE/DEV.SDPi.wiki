@@ -1,0 +1,27 @@
+
+The IHE SDPi Supplement defines four profiles as extensions of the IHE Devices (DEV) Technical Framework (TF):
+
+. *SDPi-P*  for *_Plug-and-trust Interoperability_* device-to-device across a Web Services infrastructure 
+. *SDPi-R*  for *_Reporting_* content from devices, including physiological and therapeutic medical data
+. *SDPi-A*  for *_Alerting_* support, notifying clinicians and other personally of advisories that require attention
+. *SDPi-xC* for *_External Control_* of devices which provide device-specific services (such as triggering a blood pressure reading)
+
+The relationship of these profiles to other "foundational" standards is illustrated by the following diagram:
+
+image::./images/SDPi-FHIR-SDPi-Profiles-Model.png[,500,,,align="center"]
+
+{empty} +
+The content of this created using https://asciidoc.org/[AsciiDoc] with a "best effort" alignment to with the https://github.com/IHE/publications/wiki[IHE/publications] current process and technical / toolchain approach. 
+
+The following articles provide background rationale and guidance for the creation, publication and maintenance of the SDPi supplement ...
+
+* link:SDPi-Editorial-Planning-and-Versions[SDPi Editorial Plan & Versions]
+* link:Crafting-AsciiDoc-based-SDPi-Supplement-Content[Crafting AsciiDoc-based SDPi Supplement Content] +
+* link:Managing-SDPi-Development-Using-GitHub-Projects[Managing SDPi Development Using GitHub Projects] +
+* link:SDPi-File-Organization-Scheme[SDPi File Organization Scheme] +
+* link:IHE-TF-SDPi-Content-in-AsciiDoc[IHE Technical Framework / SDPi Content in AsciiDoc] +
+* Integrating resolved "Topics of Interest" into GitHub & SDPi Supplement +
+* Support for "Requirements Interoperability" +
+* Publishing content to HTML and PDF (Note:  _PDF is no longer a target for IHE TF Publications_) +
+* Workflow:  Creation to Review to Publication +
+* ... +
