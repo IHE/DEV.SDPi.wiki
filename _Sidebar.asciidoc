@@ -1,6 +1,6 @@
 *Gemini SES+MDI Program articles ...*
 
-* https://github.com/IHE/sdpi-fhir/wiki[Home]
+* link:Home[Home]
 * link:Program-Coordination-Co-Working-Spaces[Gemini Program Coordination & Co-Working Spaces] +
 * link:IHE-SDPi-Supplement[IHE SDPi Supplement] +
 ** link:SDPi-Editorial-Planning-and-Versions[SDPi Editorial Plan & Versions] +
