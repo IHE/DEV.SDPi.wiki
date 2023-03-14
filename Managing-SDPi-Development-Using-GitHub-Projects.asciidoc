@@ -1,10 +1,11 @@
 = Managing SDPi Development Using GitHub Projects
-:toc: right
 
+:toc: right
 
 #*TODO:*  Add general workflow and approach using GitHub Projects, Issues, Kanban board, workflow, milestones, automation, etc.  ALSO reference the general article on the home page about doing Gemini work & project planning#
 
 == GitHub Projects - Overview & Co-working Space
+
 #TODO:  Basic rationale for using github projects / issues / automation / kanban board / workflow / milestones / etc.  + "classic" vs. "new" projects, projects for AsciiDoc based guidance documents - Gemini SES+MDI projects NOT managed in github???#
 
 See the related article "Program Coordination Co-Working Spaces" <add a link to the article here>
@@ -15,15 +16,18 @@ image::./images/SDPi-FHIR-Project-Tooling-Overview.png[ToI,500,,,align="center"]
 
 
 == Creating New Projects
+
 #TODO:  include links to relevant articles; projects that are already created vs. projects to be updated#
 
 == Linking Projects to Wiki Updates
+
 #TODO:  Provide guidance and perhaps a CHECKLIST? for project Issues managed in the repo to updates to be made to the wiki documentation
 
 == Workflow Using Issues & Automation
 #TODO:  Chart how to use automation and github "issues" to manage tasks and updates to the SDPi specifications and other work products (e.g., documents)#
 
 === Issue Creation  [[issue_creation]]
+
 For each Issue
 
 Note:  Issues are plan tasks that have no sub tasks
@@ -78,7 +82,9 @@ Once an issue is created (see <<issue_creation>> above), and developers are read
 .. "Convert to issue" - highlight the task and select the radial button on the right
 .. Configure the new issue (which has the name of the task's text)
 .. Create a branch for this subtask issue
-. Work on branch(es) , changing issue status to "In progress"
+. Work on branch(es)
+.. Change issue status to "In progress"
+.. link:Updating-the-Changelog.asciidoc[Update the CHANGELOG.md]
 . Open one Pull Request (PR) per branch (main issue or subtask) once work is completed
 .. Change issue status to "Review in progress"
 .. Preform review process for each branch, approving each as completed
@@ -90,6 +96,7 @@ WARNING:  This process may be "tweaked" with more team experience, but it is a g
 {empty} +
 
 == Tracking Progress Against Milestones
+
 #TODO:  Craft how to use github milestones for the tracking of multi-issue coordination around major capabilities / updates.  See https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/creating-and-editing-milestones-for-issues-and-pull-requests[Using Labels and Milestones to Track Work...]#
 
 Note:  SmartSheet "Finish" milestones are at the task level where there are no further subtasks; some discretion should be applied!
@@ -99,12 +106,56 @@ Note:  SmartSheet "Finish" milestones are at the task level where there are no f
 
 == "Bug" Fix Management via Labels
 
-In order to capture discrepancies or "bugs" with the SDPi specification and related artifacts / documentation, a special set of issues have been defined and can be associated with any Github Issue that is created.  Currently only two labels have been defined: "SDPi Spec Fix" and "SDPi Wiki Fix"; however, more may be added in the future, if finer level of distinction are needed.
+In order to capture discrepancies or "bugs" with the SDPi specification and related artifacts / documentation, a special set of issues have been defined and can be associated with any Github Issue that is created.  Currently only two labels have been defined: "Spec Fix" and "Wiki Fix"; however, more may be added in the future, if finer level of distinction are needed.
 
-Taking this approach enables easy searching of existing "bugs" associated with Issues:  *_"https://github.com/IHE/sdpi-fhir/labels/<label name>"_*
+Taking this approach enables easy searching of existing "bugs" associated with Issues:  *_"https://github.com/IHE/DEV.SDPi/labels/<label name>"_*
 
 Of course, search filters can be created for repeated fix management tracking efforts.
 
 CAUTION:  Label naming conventions may change in the future.  For example, to remove spaces (use underlines instead) and only lower case characters.  This would make simple ad hoc searches using the example URL above much simpler to remember.  Just sayin' ...
 
+== Running an SDPi release
 
+This section describes the process to create an SDPi release on Github.
+
+.Release process
+[source,mermaid]
+....
+flowchart TD
+    start((Start)) --> createtag[Create Tag]
+    createtag[Create Tag] --> buildtag[Get Master Build ZIP for Tag]
+    buildtag[Get Master Build ZIP for Tag] --> createreleasepage[Create Release Page]
+    createreleasepage[Create Release Page] --> Configure
+    subgraph Configure
+        direction TB
+        uploadzip[Upload ZIP]
+        addtag[Add Tag]
+        addchangeloglink[Add Changelog Link]
+    end
+....
+
+=== Create Tag
+
+TBD
+
+=== Get Master Build ZIP for Tag
+
+TBD
+
+=== Create Release Page
+
+TBD
+
+=== Configure
+
+==== Upload ZIP
+
+TBD
+
+==== Add Tag
+
+TBD
+
+==== Add Changelog Link
+
+TBD
