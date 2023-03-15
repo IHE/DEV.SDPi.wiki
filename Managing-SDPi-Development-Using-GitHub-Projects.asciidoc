@@ -132,7 +132,7 @@ flowchart TD
         addtag[Add Tag]
         addchangeloglink[Add Changelog Link]
     end
-    Configure -> end((End))
+    Configure --> stop((Stop))
 ....
 
 === Create Tag
