@@ -147,7 +147,14 @@ A master build Git hash can be obtained by
 
 image:images/find-build-for-tag.png[]
 
-The Git hash can be copied and used in Github Desktop or the Git command line interface to create a tag that corresponds to the hash.
+The Git hash can be copied and used in the Git command line interface (or Github Desktop) to create a tag that corresponds to the hash.
+Push that tag to Github:
+
+....
+$ git checkout <git-hash>
+$ git tag <tag-name>
+$ git push origin <tag-name>
+....
 
 === Get Master Build ZIP for Tag
 
