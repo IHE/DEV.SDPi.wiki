@@ -132,6 +132,7 @@ flowchart TD
         addtag[Add Tag]
         addchangeloglink[Add Changelog Link]
     end
+    Configure -> end((End))
 ....
 
 === Create Tag
@@ -146,7 +147,7 @@ A master build Git hash can be obtained by
 
 image:images/find-build-for-tag.png[]
 
-The Git hash can be copied and used in Github Desktop or the Git command line interface to create a tag that corresponds the hash.
+The Git hash can be copied and used in Github Desktop or the Git command line interface to create a tag that corresponds to the hash.
 
 === Get Master Build ZIP for Tag
 
