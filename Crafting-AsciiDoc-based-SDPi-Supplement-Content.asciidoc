@@ -132,13 +132,13 @@ ____
 {empty} +
 
 ===  Github Wiki Challenges & Tooling Approach
-Though creating a branch in a https://github.com/IHE/sdpi-fhir/[github repo like sdpi-fhir] is simple enough (from the "<> Code" tab), similar support for wiki update projects is not so obvious, though just as desirable when having multiple contributors author articles on the same wiki.  To that end, after numerous documentation searches by a few individuals, the approach(es) below achieved the desired ends.
+Though creating a branch in a https://github.com/IHE/DEV.SDPi/[github repo like DEV.SDPi] is simple enough (from the "<> Code" tab), similar support for wiki update projects is not so obvious, though just as desirable when having multiple contributors author articles on the same wiki.  To that end, after numerous documentation searches by a few individuals, the approach(es) below achieved the desired ends.
 
 Of course, on the github wiki pages, if you have sufficient authorization, there is a green "New page" button toward the top right; however, this simply provides for limited authoring based on the github AsciiDoc (or markdown) editor, and there is no repo branching support provided for this authoring interface.  Simple published page editing can also be accomplished using the built-in wiki page editor.  Simply select the grey "Edit" button next to the "New page" button.
 
 ===  Example for a Github Wiki Branch Project
 
-The following platform configuration was used for updating the https://github.com/IHE/sdpi-fhir/wiki[sdpi-fhir github repo wiki]:
+The following platform configuration was used for updating the https://github.com/IHE/DEV.SDPi/wiki[DEV.SDPi github repo wiki]:
 
 *  Windows 10 on a Microsoft Surface 3 PC +
 *  Github Desktop (*GHD*) +
@@ -147,15 +147,15 @@ The following platform configuration was used for updating the https://github.co
 
 Github wiki pages also provide a URL for cloning the wiki.  See the "Clone this wiki locally" element on the right in the wiki page sidebar.
 
-Based on the platform tools above, the following steps can be used to clone, branch, edit and publsh sdpi-fhir repo wiki pages:
+Based on the platform tools above, the following steps can be used to clone, branch, edit and publish DEV.SDPi repo wiki pages:
 
 . *Using PSGit, clone the wiki onto your local computer*
-*  copy the "clone this wiki locally" from the repo's wiki page (e.g., https://github.com/IHE/sdpi-fhir.wiki.git)
-*  create the home directory into which the wiki fils will be cloned (e.g., c:\sdpi-fhir\repositories\)
-*  PSGit:  cd :\sdpi-fhir\repositories\
-*  PSGit:  git clone https://github.com/IHE/sdpi-fhir.wiki.git
+*  copy the "clone this wiki locally" from the repo's wiki page (e.g., https://github.com/IHE/DEV.SDPi.wiki.git)
+*  create the home directory into which the wiki files will be cloned (e.g., c:\DEV.SDPi\repositories\)
+*  PSGit:  cd :\DEV.SDPi\repositories\
+*  PSGit:  git clone https://github.com/IHE/DEV.SDPi.wiki.git
 *  PSGit:  ls
-*  At this point, you should see all the wiki files in a new sdpi-fhir.wiki directory
+*  At this point, you should see all the wiki files in a new DEV.SDPi.wiki directory
 . *Create a new branch from the local wiki master*
 *  GHD:  File "Add local repository ..." & follow the prompts providing the local file path to the wiki repo
 *  GHD:  Verify "Current repository" is set to sdpi-fhir.wiki
@@ -182,7 +182,7 @@ Based on the platform tools above, the following steps can be used to clone, bra
 *  PSGit:  git push -u origin master
 **  Verify from the browser that the changes are now publicly published on the repo's wiki
 .  *Delete Branch* (Optional)
-*  Note:  Normally this can be done from the github browser - but cannot switch to the sdpi-fhir.wiki project
+*  Note:  Normally this can be done from the github browser - but cannot switch to the DEV.SDPi.wiki project
 *  PSGit:  git branch -d <my branch name>
 {empty} +
 [,,indent=5]
