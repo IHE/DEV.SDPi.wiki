@@ -90,8 +90,8 @@ Once the basic platform is integrated, some github configuration is required in 
 . Github Account / Profile must be created; simply go to github.com and set up an account (free)
 . Add your github ID to the sdpi-fhir repository collaboration team (send a request to mailto:Todd@ornet.org[Todd Cooper] or mailto:David.Gregorczyk@draeger.com[David Gregorczyk]).
 . In IntelliJ, select the "Git::Manage Remotes..." menu item and select "{plus}" to open a local repository:
-.. URL for the main repo: https://github.com/IHE/sdpi-fhir
-.. URL for the repo wiki: https://github.com/IHE/sdpi-fhir.wiki.git
+.. URL for the main repo: https://github.com/IHE/DEV.SDPi
+.. URL for the repo wiki: https://github.com/IHE/DEV.SDPi.wiki.git
 . Follow the directions for cloning a local copy of the repository, creating or opening a branch, etc.;  first time configuration, will require you to authorize IntelliJ to access github as YOU!  And other fun stuff ...
 
 NOTE: If you are using other "git" tools on the same computer (Git Desktop or even "git" from a terminal shell), when you log into "git" from one application, it is effective across all the applications.  In other words, if a repository branch is selected in Github Desktop, then when you go to IntelliJ, that branch will be selected.  If you modify a file in IntelliJ, then when you go to Git Desktop, the change information will be displayed.  This is a very very good thing!!!
