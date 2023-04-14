@@ -85,10 +85,10 @@ Yes, there are some *AsciiDoc WYSIWYG tools available* ... good luck ... go for 
 
 ===  Integrating Github Coordination
 
-Once the basic platform is integrated, some github configuration is required in order to make a local clone of the sdpi-fhir repository, create a branch for your work, commit and push the local work to the remote (publicly accessible) repository and to generate pull requests.  The following steps provide general github integration support, assuming the IntelliJ platform and / or Git Desktop or other is installed and being used:
+Once the basic platform is integrated, some github configuration is required in order to make a local clone of the DEV.SDPi repository, create a branch for your work, commit and push the local work to the remote (publicly accessible) repository and to generate pull requests.  The following steps provide general github integration support, assuming the IntelliJ platform and / or Git Desktop or other is installed and being used:
 
 . Github Account / Profile must be created; simply go to github.com and set up an account (free)
-. Add your github ID to the sdpi-fhir repository collaboration team (send a request to mailto:Todd@ornet.org[Todd Cooper] or mailto:David.Gregorczyk@draeger.com[David Gregorczyk]).
+. Add your github ID to the DEV.SDPi repository collaboration team (send a request to mailto:Todd@ornet.org[Todd Cooper] or mailto:David.Gregorczyk@draeger.com[David Gregorczyk]).
 . In IntelliJ, select the "Git::Manage Remotes..." menu item and select "{plus}" to open a local repository:
 .. URL for the main repo: https://github.com/IHE/DEV.SDPi
 .. URL for the repo wiki: https://github.com/IHE/DEV.SDPi.wiki.git
@@ -97,7 +97,7 @@ Once the basic platform is integrated, some github configuration is required in 
 NOTE: If you are using other "git" tools on the same computer (Git Desktop or even "git" from a terminal shell), when you log into "git" from one application, it is effective across all the applications.  In other words, if a repository branch is selected in Github Desktop, then when you go to IntelliJ, that branch will be selected.  If you modify a file in IntelliJ, then when you go to Git Desktop, the change information will be displayed.  This is a very very good thing!!!
 
 == Workflow:  From Creation to Review to Publication
-Once the IntelliJ IDEA / AsciiDoctor Plugin installation is completed, the sdpi-fhir repo can be branched, fetched to the local drive, and opened (File->Open) for editing.  The workflow for SDPi supplement updates can be summarized as follows:
+Once the IntelliJ IDEA / AsciiDoctor Plugin installation is completed, the DEV.SDPi repo can be branched, fetched to the local drive, and opened (File->Open) for editing.  The workflow for SDPi supplement updates can be summarized as follows:
 
 .  Branch the repo for the work to be done (using a browser interface, the desktop application, GitHub CLI, or other tooling)
 .  Push the branch and generate a Pull Request (back to the master)
@@ -158,7 +158,7 @@ Based on the platform tools above, the following steps can be used to clone, bra
 *  At this point, you should see all the wiki files in a new DEV.SDPi.wiki directory
 . *Create a new branch from the local wiki master*
 *  GHD:  File "Add local repository ..." & follow the prompts providing the local file path to the wiki repo
-*  GHD:  Verify "Current repository" is set to sdpi-fhir.wiki
+*  GHD:  Verify "Current repository" is set to DEV.SDPi.wiki
 *  GHD:  Under "Current branch" in the same status bar, select the down arrow, enter the name of the new branch & select "New branch" button
 *  PSGit:  git branch
 **  The new branch should show up and be selected

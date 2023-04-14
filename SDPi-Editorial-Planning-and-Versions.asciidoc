@@ -19,14 +19,16 @@ As seen in the release detail sections below (e.g., <<sdpi_v_1.0_detail>>), each
 * RI+MC+RR (metadata) support
 * Corrections, Fixes ...
 
-=== Major & Minor Versioning
-Release versions have a major and a minor version number, which is allocated as follows:
+=== Major, Minor & Fix Versioning
+Release versions have a major, a minor and a fix version number (e.g., 1.0.0), which is allocated as follows:
 
 *Major* - Use Case {plus} Technical Capabilities that represent significant additions to the SDPi ecosystem
 
 *Minor* - Corrections / fixes, Topics of Interest integration, _incremental_ scenario / technical capability support
 
-NOTE:  *Backwards Compatibility* -- For *_Minor_* revisions, backwards ("non-breaking") compatibility is ensured.  For *_Major_* revisions, breaking changes may be introduced, but only if absolutely necessary.
+*Fix* - ONLY Editorial corrections / fixes, providing for quick updates that cannot wait until the next Minor or Major release
+
+NOTE:  *Backwards Compatibility* -- For *_Minor_* & *_Fix_* revisions, backwards ("non-breaking") compatibility is ensured.  For *_Major_* revisions, breaking changes may be introduced, but only if absolutely necessary.
 
 As stated in the following section, major versions will generally be released annually.  Of course, Major versions also integrate those enhancements that might otherwise be in the next Minor update release.
 
@@ -36,9 +38,9 @@ Once SDPi 1.0 is published (see target "Date" in the _<<table_version_planning_h
 . (2 Months)  Planning for the next release
 . (3 Months)  Development of content for next release
 . (1 Month)   IHE-HL7 Internal WG Review
-. (1 Month)   Public Comment & Resolution
+. (1 Month)   Public Comment & Resolution (Required for Major releases)
 
-Completion of step (2) above would be the end of each calendar quarter.
+Completion of step (2) above will target the end of each calendar quarter.
 
 CAUTION:  Alternatively, releases may be advanced in a 3-per-year cadence and aligned with the HL7 balloting cycle as well.
 
@@ -47,17 +49,19 @@ Although step (1) indicated that next release planning will happen on a quarterl
 == SDPi Version Plan / History
 The following _<<table_version_planning_history>>_ table provides SDPi specification version planning and history information:
 
+NOTE: Project details may be provided in the https://app.smartsheet.com/sheets/cVgHmFrV4G9PjMxGm67F65Jmw2g7qv9xRxRqqqM1[SDPi's Smartsheet tool].
+
 [[table_version_planning_history]]
 .SDPi Version Planning & History
 
 [%autowidth]
 [cols="^1,^1,^1,<1,<1"]
 |===
-| Version | Date | Projects | Scope | Comment
+| Version | Date | Projects / Milestones | Scope | Comment
 
 .^| 1.0
-.^| 2023.01.02
-.^| https://github.com/IHE/sdpi-fhir/projects/3[SDPi 1.0 Baseline Document (Ready for Review)]
+.^| 2023.04.07
+.^| [SDPi 1.0 Baseline Document (Ready for Review)]
 a| *Use Case Capabilities:* +
 
 * Remote viewing of patient data & alert events +
@@ -70,26 +74,82 @@ a| *Use Case Capabilities:* +
 
 See <<sdpi_v_1.0_detail>> for more information.
 
-| Date will be when the SDPi 1.0 TF will be submitted for publication
+| End Q1 2023 (31 March)
 
 
 .^| 1.1
-.^| 2023.06.01
-.^| TBD
-| TBD
+.^| 2023.06.30
+.^| Milestones:  https://github.com/IHE/DEV.SDPi/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22SDPi+1.1+Review%22[SDPi 1.1 Review] +
+
+https://github.com/IHE/DEV.SDPi/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22SDPi+1.1+Publication%22[SDPi 1.1 Publication]
+
+a| *Issues deferred from 1.0*, and +
+
+* NTP Support +
+
+* Discovery Proxy
 
 See <<sdpi_v_1.1_detail>> for more information.
 
-| Core content will be completed end Q1 2023
+| Core content will be completed end Q2 2023 (June 30); +
+
+Some items are dependent on standard publication by IEEE
+
+.^| 1.2
+.^| 2023.09.30
+.^| Milestones:  https://github.com/IHE/DEV.SDPi/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22SDPi+1.2+Review%22[SDPi 1.2 Review] +
+
+https://github.com/IHE/DEV.SDPi/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22SDPi+1.2+Publication%22[SDPi 1.2 Publication]
+
+a|  *Production Ready*
+
+Adding support for:
+
+* Context Management +
+
+* Aggregators +
+
+* Localization Service +
+
+* Gateway ADT Service
+
+See <<sdpi_v_1.2_detail>> for more information.
+
+| Core content will be completed end Q3 2023 +
+
+Some items are pending completion of the July 2023 SDPi Workshop
 
 .^| 2.0
-.^| 2023.09.01
-.^| TBD
-| TBD
+.^| 2024.06.30
+.^|
+a| *Alarm Management*
+
+Comprehensive support for device alerting, including:
+
+* Alert Delegation
+
+* Alert Delegation Chains & Multi-DAS/DIS Environments
+
+* Smart Alarm Systems
 
 See <<sdpi_v_2.0_detail>> for more information.
 
+| Core content will be completed end Q2 2023;
+
+Completion of the IEEE 11073-10702 Alert PKP standard is a prerequisite.
+
+.^| 3.0
+.^| 2025.06.30
+.^|
+a| *Device Control*
+
+Add comprehensive support for device control.
+
+See <<sdpi_v_3.0_detail>> for more information.
+
 | Core content will be completed end Q2 2023
+
+Completion of the IEEE 11073-10703 Control PKP standard is a prerequisite.
 
 |===
 
@@ -139,19 +199,57 @@ See <<sdpi_v_2.0_detail>> for more information.
 {empty} +
 
 === SDPi Version: 1.1 (Detail)    [[sdpi_v_1.1_detail]]
-Incremental updates will be determined at the editorial completion of SDPi 1.0.
+Completion of issues deferred from the SDPi 1.0 release(s).
 
-Some https://confluence.hl7.org/x/0yPxB[Topics of Interest] are already marked as 1.1 or later.
+Additional capabilities to be added include:
+
+* NTP support
+* Discovery Proxy
+
+See https://github.com/IHE/DEV.SDPi/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22SDPi+1.1+Review%22[SDPi 1.1 Review Issues] for a complete list.
+
+Consult also the https://confluence.hl7.org/x/0yPxB[Topics of Interest] table for items marked as 1.1 or later.
 
 Additionally, two of the ISO/IEEE 11073-1070x Participant Key Purposes standards should be published by the end of 2022 and may be applied, namely:
 
-* 11073-10700  Base PKP (applies primarily to the SDPi-P profile)
-* 11073-10701  Metric PKP (applies primarily to the SDPi-R profile)
+* 11073-10700  Base PKP (applies primarily to the SDPi-P profile) - _Pending publication of the IEEE standard_
+* 11073-10701  Metric PKP (applies primarily to the SDPi-R profile) - _Pending publication of the IEEE standard_
 * TF-1 Appendix B Standards Conformance support information (e.g., IEEE 11073 ICS Tables)
 
 {empty} +
 
+=== SDPi Version: 1.2 (Detail)    [[sdpi_v_1.2_detail]]
+
+Focus is the addition of any specifications required to ensure enabling *_Production Ready_* product implementations.
+
+This includes adding support for:
+
+* Context Management (including LocationContext, EnsembleContext, PatientContext) +
+
+* Aggregator systems (including infusion pump aggregators and multi-component physiological monitors) +
+
+* Localization Service +
+
+* Gateway ADT Service (providing SOMDS CONSUMER actors with access to remote patient demographics information)
+
+Completion of issues deferred from the SDPi 1.1 release(s).
+
+See https://github.com/IHE/DEV.SDPi/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22SDPi+1.2+Review%22[SDPi 1.2 Review Issues] for a complete list.
+
+Consult also the https://confluence.hl7.org/x/0yPxB[Topics of Interest] table for items marked as 1.2 or later.
+
 === SDPi Version: 2.0 (Detail)  [[sdpi_v_2.0_detail]]
+
+Focus: *Alarm Management*
+
+Comprehensive support for device alerting, including:
+
+* Alert Delegation
+
+* Alert Delegation Chains & Multi-DAS/DIS Environments
+
+* Smart Alarm Systems
+
 The key use case based capabilities to be added in SDPi 2.0 will be determined after completion of the SDPi 1.0 supplement.  In general, though, the following capabilities are under consideration:
 
 * Silent ICU & Smart Alarming Support (including alert delegation & full DAS & cDAS)
@@ -161,12 +259,25 @@ The key use case based capabilities to be added in SDPi 2.0 will be determined a
 * Bidirectional Gateways (for bringing information into a SOMDS)
 These use cases and technical features will be evaluated by the Gemini SES+MDI program management "Roadmap" team.  For more information, contact mailto:Todd@ornet.org[Todd Cooper / Program Manager].
 
+Note:  This release is highly dependent on the completion and publication of the IEEE 11073-10702 Alert PKP standard.
+
+=== SDPi Version: 3.0 (Detail)  [[sdpi_v_3.0_detail]]
+
+Focus: *External Control*
+
+Support for device external control, including use cases for:
+
+* Infusion Pump Dose Rate Tritation
+* Closed-loop control (in an ensemble)
+
+Note:  This release is highly dependent on the completion and publication of the IEEE 11073-10703 Control PKP standard.
+
 == SDPi Editorial Team
 Development of any significant specification requires the active and focused involvement of a team of experts, and this is the case for SDPi!  In table below, the editorial roles for this project are described, along with the groups and individuals who are involved in each editorial function.  For a more detailed description of how these teams and communities coordinate their work within the Gemini SES+MDI program, see the related article:  link:Program-Coordination-Co-Working-Spaces[_Gemini Program Coordination & Co-Working Spaces_].
 
 {empty} +
 
-NOTE: The individuals and focus area assignments in the following _<<table_editorial_roles_team>>_ table are _dynamic_ and indicate those currently working on the SDPi specification version.  For current (in the moment!) activities, including individual's assignments, see the detail in the sdpi-fhir github projects, as described in the article:  link:Managing-SDPi-Development-Using-GitHub-Projects[_Managing SDPi Development Using GitHub Projects_]. +
+NOTE: The individuals and focus area assignments in the following _<<table_editorial_roles_team>>_ table are _dynamic_ and indicate those currently working on the SDPi specification version.  For current (in the moment!) activities, including individual's assignments, see the detail in the DEV.SDPi github projects, as described in the article:  link:Managing-SDPi-Development-Using-GitHub-Projects[_Managing SDPi Development Using GitHub Projects_]. +
 {empty} +
 info (emails) are provided for specific individuals; however, for general questions please contact either mailto:Todd@ornet.org[Todd Cooper / Gemini SES+MDI program manager], or mailto:johnrhoads@johnrhoads.net[John Rhoads / IHE DEV Technical Program Manager].
 

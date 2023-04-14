@@ -44,7 +44,7 @@ Alternatively, a specific repository could have been created solely for the prof
 
 NOTE:  "volume0" may also be added if needed, as well as subfolders, as mentioned above
 
-**Github "Pages" **note - Currently the handoff from the domain (here DEV) development team of the rendered HTML files to IHE Publications team happens through the Github Pages capability (see https://pages.github.com/[Github Pages documentation] for more information).  Before sending the SDPi 1.0 HTML to IHE Publications, the rendered content in the sdpi-supplement folder  *_may_* need to be integrated with the sdpi-fhir Pages settings to enable moving it to the https://ihe.github.io/index.html[ihe.github.io] site for DEV domain interal review and public comment review. If so, the work effort should be relatively straightforward.
+**Github "Pages" **note - Currently the handoff from the domain (here DEV) development team of the rendered HTML files to IHE Publications team happens through the Github Pages capability (see https://pages.github.com/[Github Pages documentation] for more information).  Before sending the SDPi 1.0 HTML to IHE Publications, the rendered content in the sdpi-supplement folder  *_may_* need to be integrated with the DEV.SDPi Pages settings to enable moving it to the https://ihe.github.io/index.html[ihe.github.io] site for DEV domain interal review and public comment review. If so, the work effort should be relatively straightforward.
 
 == File Naming Conventions
 
@@ -53,7 +53,7 @@ For consistency, the following GENERAL file naming conventions shall apply:
 . *All Lowercase* (not _mixed_, not _all upper_)
 . *Dashes* (not _underscores_, not _periods_, etc.)
 .. Exception would be the integration of file baseline section numbering (e.g., _tf3-ch-8.2.8-biceps-content.adoc_) - see _<<sdpi-file-conventions-baseline-section-numbering>>_ below
-.. Underscores may be used in some folder names (e.g., sdpi-fhir/SDPi_Supplement/)  (Note: this also breaks the "all lowercase" convention above)
+.. Underscores may be used in some _folder names_  (Note: this also breaks the "all lowercase" convention above)
 . *No special characters* (ampersands, em dashes, plus signs, etc.)
 . *File extension* is *.adoc* (not _.asciidoc_)
 

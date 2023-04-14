@@ -85,10 +85,10 @@ If the consensus resolution results in "Formalized in SES+MDI Artifacts", this w
 
 Although the primary technical focus of the Gemini SES+MDI program is the creation and maintenance of the SDPi specification ( as a supplement to the IHE Devices (DEV) Technical Framework), additional deliverables may be crafted such as an EP Guidance document or a paper on how product conformity assessment and "regulatory submission ready" test reports will be achieved.  This may also be part of a ToI resolution, for example, a guidelines document for how networks of SDPi plug-and-trust products should be configured to properly support alarm delegation, "cDAS" systems and smart alerting components.  Though all the technical provisions may be included in the SDPi specification, a document such as this would provide additional help for implementers that may not be clear when reviewing the specifications.
 
-In these cases, a work stream will be added to the program, along with milestones and tasks, and then a home in the sdpi-fhir repository will be created for the document, and it will be developed in the same way as the core SDPi specification.
+In these cases, a work stream will be added to the program, along with milestones and tasks, and then a home in the DEV.SDPi repository will be created for the document, and it will be developed in the same way as the core SDPi specification.
 
 [NOTE]
-Another alternative is to create a different github repository for each document or paper (or other deliverables) to be created.  Perhaps if the work was starting fresh, this would be a preferred approach; however, at the 2.5 year stage, we have the sdpi-fhir repository that is used to persist all the project materials to date.  This includes presentations (PDF and pptx), models and other xml files, document drafts and supporting content, etc.  As a result, it is easier to continue this one-repo approach and to manage it (e.g., by the folder structure and projects / issues / labels etc) as we are for all the other work items.
+Another alternative is to create a different github repository for each document or paper (or other deliverables) to be created.  Perhaps if the work was starting fresh, this would be a preferred approach; however, at the 2.5 year stage, we have the DEV.SDPi repository that is used to persist all the project materials to date.  This includes presentations (PDF and pptx), models and other xml files, document drafts and supporting content, etc.  As a result, it is easier to continue this one-repo approach and to manage it (e.g., by the folder structure and projects / issues / labels etc) as we are for all the other work items.
 
 
 === Other Co-Working Aspects
@@ -120,9 +120,9 @@ As illustrated in _<<figure_sdpi-fhir-tooling-overview>>_ above, the detail in t
 
 *TODO:*  When actual development work is ready to begin, it will be managed and tracked using github Projects / Milestones / Issues / Branch-Pull-Merge / Kanban Board ... use of labels for grouping; possibility of milestones / projects covering multiple repos (out of scope but mention it)
 
-Once the project planning is complete (at least at an initial level), then the core focus of activity is within the program's https://github.com/IHE/sdpi-fhir/wiki[IHE github repository:  _sdpi-fhir_].
+Once the project planning is complete (at least at an initial level), then the core focus of activity is within the program's https://github.com/IHE/DEV.SDPi/wiki[IHE github repository:  _DEV.SDPi_].
 
-Co-Working Space Tooling Focus:  https://github.com/IHE/sdpi-fhir/wiki[*_Github_*]
+Co-Working Space Tooling Focus:  https://github.com/IHE/DEV.SDPi/wiki[*_Github_*]
 
 The following article provides detail for how github is used to facilitate and manage each project's development activities:  link:Managing-SDPi-Development-Using-GitHub-Projects.asciidoc[_Managing SDPi Development Using GitHub Projects_]
 
@@ -134,7 +134,7 @@ As shown in the graphic above, SmartSheet constructs are lined to Github constru
 
 Given the limited level of detail at the project/task planning level, additional subtasks may be added in the Github Issue (as Task boxes).  This helps ensure that a limited amount of information is duplicated between the two tools and that the project management content only has the level of detail necessary to plan and track  program activities.
 
-The integrated project "kanban" board allows for easy viewing of development activity status.  All artifact updates are persisted in the repository (sdpi-fhir), and all review discussions, decisions / resolutions, and approvals are also captured.
+The integrated project "kanban" board allows for easy viewing of development activity status.  All artifact updates are persisted in the repository (DEV.SDPi), and all review discussions, decisions / resolutions, and approvals are also captured.
 
 NOTE:  Automation between SmartSheet and Github is possible (there are a number of open source tools available), but at the present, the updates (e.g., task status and completion or milestone changes), will be accomplished manually.
 
