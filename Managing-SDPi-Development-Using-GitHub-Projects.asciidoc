@@ -128,69 +128,71 @@ flowchart TD
     createreleasepage[Create Release Page] --> Configure
     subgraph Configure
         direction TB
-        uploadzip[Upload ZIP]
-        addtag[Add Tag]
+        addtag[Apply Tag]
+        addtitle[Add title]
         addchangeloglink[Add Changelog Link]
+        uploadzip[Upload ZIP]
     end
     Configure --> stop((Stop))
 ....
 
+=== Create Release Branch
+
+First, we need a release branch to conserve the state for which we want to generate a release:
+
+....
+$ git checkout master
+$ git pull
+$ git branch -b release-X.Y.Z
+$ git push origin release-X.Y.Z
+....
+
 === Create Tag
 
-First, a version release tag needs to be created.
-Navigate to the master build that corresponds to a released document version.
-A master build Git hash can be obtained by
-
-1. navigating to the Github Actions,
-2. clicking on _Latest Master Build_ and then
-3. looking at the master build that corresponds to the desired release, which is typically the upper item:
-
-image:images/find-build-for-tag.png[]
-
-The Git hash can be copied and used in the Git command line interface (or Github Desktop) to create a tag that corresponds to the hash.
-Push that tag to Github:
+Second, a version release tag needs to be created based on the release branch.
 
 ....
-$ git checkout <git-hash>
-$ git tag <tag-name>
-$ git push origin <tag-name>
+$ git checkout release-X.Y.Z
+$ git tag X.Y.Z
+$ git push origin X.Y.Z
 ....
 
-=== Get Master Build ZIP for Tag
+=== Get Release Branch Build ZIP for Tag
 
-Download the artifact from the master build that corresponds to the created tag.
+Download the artifact from the release branch build.
 This ensures coherency between the tag and the build artifact that will appear on the release page.
 
 === Create Release Page
 
-On the link:https://github.com/IHE/DEV.SDPi[SDPi home page], a click on _Create new release_ opens the dialog to configure and add a new release:
-
-image:images/create-new-release.png[]
+On the link:https://github.com/IHE/DEV.SDPi[SDPi home page], a click on link:https://github.com/IHE/DEV.SDPi/releases/new[_Create new release_] opens the dialog to configure and add a new release.
 
 === Configure
 
-The release page looks like this:
-
-image:images/release-page.png[]
-
-==== Upload ZIP
-
-Down below on the release page, the downloaded ZIP file can be uploaded to provide an offline copy of the release.
-
-==== Add Tag
+==== Apply Tag
 
 On the top, choose the tag that was created corresponding to the released document.
+
+==== Add title 
+Add a release title. For a Trial Implementation release, the title is __Release of X.Y.Z for TI__.
 
 ==== Add Changelog Link
 
 Add a link to the changelog that belongs to the chosen tag:
 
-`\https://github.com/IHE/DEV.SDPi/blob/*<tag-name>*/CHANGELOG.md`
+....
+[📋Please click here for a detailed changelog](https://github.com/HL7/DEV.SDPi/blob/X.Y.Z/CHANGELOG.md)
+....
 
-This prevents the release author from copy-pasting the information from the changelog.
+This spares the release author to copy-paste the information from the changelog.
+
+==== Upload ZIP
+
+Down below on the release page, the downloaded ZIP file has to be uploaded to provide an offline copy of the release.
 
 ==== Pre-release
 
 For any release that is not going into production, select _Set as a pre-release_.
 
 Once done, hit the _Publish release_ button.
+
+WARNING: The release page has to be created on the link:https://github.com/HL7/DEV.SDPi[HL7 SDPi Github page] one day later, starting at __Create Release Page__. 
