@@ -195,4 +195,4 @@ For any release that is not going into production, select _Set as a pre-release_
 
 Once done, hit the _Publish release_ button.
 
-WARNING: The release page has to be created on the link:https://github.com/HL7/DEV.SDPi[HL7 SDPi Github page] one day later, starting at __Create Release Page__. 
+IMPORTANT: The release page has to be created on the link:https://github.com/HL7/DEV.SDPi[HL7 SDPi Github page] one day later, starting at __Create Release Page__. 
