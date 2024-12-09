@@ -6,6 +6,6 @@
 
 NOTE: The content for this article is first being developed within the DEV.SDPi repository to facilitate handy access and updates by SDPi content editors.  Once SDPi 1.0 is published, then that article content will be refactored and included here.  +
 {EMPTY} +
-For the article under development, see https://github.com/IHE/DEV.SDPi/tree/master/SDPi_Supplement/sdpi-article-ihe-tf-asciidoc-cookbook.adoc[SDPi Article:  IHE TF AsciiDoc Cookbook].
+For the article under development, see https://github.com/IHE/DEV.SDPi/blob/master/articles/sdpi-article-ihe-tf-asciidoc-cookbook.adoc[SDPi Article:  IHE TF AsciiDoc Cookbook].
 
 {empty} +
